@@ -6,6 +6,7 @@ If you run into errors, please try those hints:
 ```
 sudo apt-get install python3-dev gcc make
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -14,6 +15,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ```
 sudo yum install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -22,6 +24,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ```
 sudo dnf install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -30,6 +33,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ```
 sudo zypper in python3-devel gcc make
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -38,6 +42,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ```
 apt-cyg install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -46,6 +51,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 Do https://github.com/oliver-zehentleitner/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS
 ```
 python3 -m pip install setuptools --upgrade
+python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
@@ -54,6 +60,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 Install "Build Tools for Visual Studio": https://visualstudio.microsoft.com/downloads/
 ```
 py -m pip install setuptools --upgrade
+py -m pip install setuptools_rust --upgrade
 py -m pip install wheel --upgrade
 py -m pip install unicorn-binance-suite --upgrade
 ```
