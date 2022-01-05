@@ -1,0 +1,2 @@
+[UNICORN Binance Suite](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite) is an open source project which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-websocket-api/blob/master/CONTRIBUTING.md).
