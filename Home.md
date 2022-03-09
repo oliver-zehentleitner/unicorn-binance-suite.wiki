@@ -1,1 +1,1 @@
-Welcome to the unicorn-binance-suite wiki!
+Welcome to the [UNICORN Binance Suite](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite) wiki!
