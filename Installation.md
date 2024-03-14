@@ -4,7 +4,7 @@ Then install the whole UNICORN Binance Suite with `python3 -m pip install unicor
 
 ## LINUX/UNIX
 
-### For apt (Ubuntu, Debian...):
+### For apt (Ubuntu, Debian...)
 ```
 sudo apt-get install python3-dev gcc make
 python3 -m pip install setuptools --upgrade
@@ -19,7 +19,7 @@ sudo pip install --upgrade pip
 sudo curl https://sh.rustup.rs -sSf | sh
 ```
 
-### For yum (CentOS, RHEL...):
+### For yum (CentOS, RHEL...)
 ```
 sudo yum install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
@@ -27,7 +27,7 @@ python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 ```
 
-### For dnf (Fedora...):
+### For dnf (Fedora...)
 ```
 sudo dnf install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
@@ -35,7 +35,7 @@ python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 ```
 
-### For zypper (openSUSE...):
+### For zypper (openSUSE...)
 ```
 sudo zypper in python3-devel gcc make
 python3 -m pip install setuptools --upgrade
@@ -43,7 +43,7 @@ python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 ```
 
-### For apt-cyg (Cygwin...):
+### For apt-cyg (Cygwin...)
 ```
 apt-cyg install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
@@ -51,7 +51,7 @@ python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
 ```
 
-### For brew (macOS):
+### For brew (macOS)
 Do [this](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS) to avoid the `SSLCertVerificationError` on Mac.
 ```
 python3 -m pip install setuptools --upgrade
