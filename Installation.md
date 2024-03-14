@@ -14,7 +14,7 @@ python3 -m pip install wheel --upgrade
 
 ### For apt (Ubuntu, Debian...) on Raspberry PI:
 ```
-sudo apt-get install libffi-dev
+sudo apt-get install libffi-dev openssl
 sudo pip install --upgrade pip
 sudo curl https://sh.rustup.rs -sSf | sh
 ```
