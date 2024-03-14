@@ -11,6 +11,12 @@ python3 -m pip install wheel --upgrade
 python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
+### For apt (Ubuntu, Debian...) on Raspberry PI:
+```
+sudo apt-get install libffi-dev
+sudo curl https://sh.rustup.rs -sSf | sh
+```
+
 ### For yum (CentOS, RHEL...):
 ```
 sudo yum install python3-devel gcc make
