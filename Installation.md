@@ -14,6 +14,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ### For apt (Ubuntu, Debian...) on Raspberry PI:
 ```
 sudo apt-get install libffi-dev
+sudo pip install --upgrade pip
 sudo curl https://sh.rustup.rs -sSf | sh
 ```
 
