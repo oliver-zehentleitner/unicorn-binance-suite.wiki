@@ -16,7 +16,7 @@ python3 -m pip install wheel --upgrade
 ```
 sudo apt-get install libffi-dev libssl-dev openssl
 sudo pip install --upgrade pip
-sudo curl https://sh.rustup.rs -sSf | sh
+sudo curl https://sh.rustup.rs -sSf | sh  # reboot afterwards!
 ```
 
 ### For yum (CentOS, RHEL...)
