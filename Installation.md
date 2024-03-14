@@ -54,7 +54,7 @@ python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For brew (macOS):
-Do https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS
+Do [this](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/ssl.SSLCertVerificationError-on-Mac-OS) to avoid the `SSLCertVerificationError` on Mac.
 ```
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
