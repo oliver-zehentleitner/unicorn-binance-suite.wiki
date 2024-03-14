@@ -1,4 +1,6 @@
-If you run into errors, please try those hints:
+In order to install our modules, please ensure that the requirements for your system are met. 
+
+Then install the whole UNICORN Binance Suite with `python3 -m pip install unicorn-binance-suite --upgrade` or simply replace "unicorn-binance-suite" with the module you explicitly want to install.
 
 ## LINUX/UNIX
 
@@ -8,7 +10,6 @@ sudo apt-get install python3-dev gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For apt (Ubuntu, Debian...) on Raspberry PI:
@@ -24,7 +25,6 @@ sudo yum install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For dnf (Fedora...):
@@ -33,7 +33,6 @@ sudo dnf install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For zypper (openSUSE...):
@@ -42,7 +41,6 @@ sudo zypper in python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For apt-cyg (Cygwin...):
@@ -51,7 +49,6 @@ apt-cyg install python3-devel gcc make
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ### For brew (macOS):
@@ -60,7 +57,6 @@ Do [this](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
-python3 -m pip install unicorn-binance-suite --upgrade
 ```
 
 ## WINDOWS
@@ -69,5 +65,4 @@ Install "Build Tools for Visual Studio": https://visualstudio.microsoft.com/down
 py -m pip install setuptools --upgrade
 py -m pip install setuptools_rust --upgrade
 py -m pip install wheel --upgrade
-py -m pip install unicorn-binance-suite --upgrade
 ```
