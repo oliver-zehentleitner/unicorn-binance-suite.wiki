@@ -6,7 +6,7 @@ Then install the whole UNICORN Binance Suite with `python3 -m pip install unicor
 
 ### For apt (Ubuntu, Debian...)
 ```
-sudo apt-get install python3-dev gcc make
+sudo apt-get install python3-dev python3-distutils gcc make 
 python3 -m pip install setuptools --upgrade
 python3 -m pip install setuptools_rust --upgrade
 python3 -m pip install wheel --upgrade
