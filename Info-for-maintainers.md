@@ -1,14 +1,6 @@
-## URLs
-Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-suite-feedstock
-
-## Create and distribute releases
-### Prerequisite
-- Linux with Python > 3.7
-
-### Packageing
-1. Update Version in Changelog, Sphinx `config.py` and Manager
-2. [Create docs](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/How-to-create-docs%3F)
-3. ./pypi/create_wheel.sh
-4. ./pypi/upload_wheel.sh
-5. Create Github Release and upload files 
-6. Edit discussion title (add version)
+1. ./dev/set_version.py X.Y.Z
+2. ./dev/sphinx/create_docs.sh
+3. git commit
+4. https://github.com/oliver-zehentleitner/unicorn-binance-suite/actions/workflows/build_wheels.yml
+5. https://github.com/oliver-zehentleitner/unicorn-binance-suite/actions/workflows/build_conda.yml
+6. Conda-Forge feedstock: https://github.com/conda-forge/unicorn-binance-suite-feedstock
